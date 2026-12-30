@@ -1,4 +1,4 @@
-#NetShield IDS/IPS
+# NetShield IDS/IPS
 
 **Hybrid Intrusion Detection and Prevention System**
 
@@ -6,7 +6,7 @@ A lightweight, lab-friendly IDS/IPS that combines **Snort signature-based detect
 
 ---
 
-##Features
+## Features
 
 ### Core Capabilities
 - ✅ **PCAP Traffic Analysis** - Analyze offline network captures using Tshark
